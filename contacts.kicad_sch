@@ -1,0 +1,3214 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "cb12e90a-8f90-5ecc-8142-1a36fea410a6")
+	(paper "A3")
+	(title_block
+		(title "Reed contacts and connectors")
+		(date "2026-12-30")
+		(rev "A1")
+		(company "eximo.se")
+		(comment 1 "16-channel I²C reed relay and MOSFET controller")
+		(comment 2 "Boards 1-7 identical; jumper shunts differ")
+	)
+	(lib_symbols
+		(symbol "power:+5V"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "relayctl:DB25F"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DB25F"
+				(at 0 -89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "relayctl:DSUB-25F_ASSMANN_A-DF25A-KG-T1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.assmann-wsw.com/uploads/datasheets/ASS_4889_CO.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DB25 female, split: unit A isolated relay contacts, unit B control side"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DB25F_1_1"
+				(rectangle
+					(start -7.62 87.63)
+					(end 7.62 -87.63)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -10.16 83.82 0)
+					(length 2.54)
+					(name "RC1_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 66.04 0)
+					(length 2.54)
+					(name "RC2_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 48.26 0)
+					(length 2.54)
+					(name "RC3_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 30.48 0)
+					(length 2.54)
+					(name "RC4_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 12.7 0)
+					(length 2.54)
+					(name "RC5_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "RC6_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -22.86 0)
+					(length 2.54)
+					(name "RC7_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -40.64 0)
+					(length 2.54)
+					(name "RC8_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -58.42 0)
+					(length 2.54)
+					(name "RC9_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -76.2 0)
+					(length 2.54)
+					(name "RC10_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 76.2 0)
+					(length 2.54)
+					(name "RC1_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 58.42 0)
+					(length 2.54)
+					(name "RC2_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 40.64 0)
+					(length 2.54)
+					(name "RC3_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 22.86 0)
+					(length 2.54)
+					(name "RC4_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "RC5_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -12.7 0)
+					(length 2.54)
+					(name "RC6_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -30.48 0)
+					(length 2.54)
+					(name "RC7_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -48.26 0)
+					(length 2.54)
+					(name "RC8_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -66.04 0)
+					(length 2.54)
+					(name "RC9_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -83.82 0)
+					(length 2.54)
+					(name "RC10_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "DB25F_2_1"
+				(rectangle
+					(start -7.62 8.89)
+					(end 7.62 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -10.16 6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 1.27 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -1.27 0)
+					(length 2.54)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -6.35 0)
+					(length 2.54)
+					(name "SHELL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "relayctl:RGT13"
+			(pin_names
+				(offset 0.5)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "K"
+				(at 6 2 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RGT 13/1-03/505/01"
+				(at 6 -1 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.radiomuseum.org/tubes/tube_rgt131-0300501.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RFT reed relay, SPST-NO, 5 V coil, approx. 700 ohm, no internal diode. Coil 2-6, contact 8-14 (measured). Pins 1 and 7 only for modern DIP replacements."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RGT13_1_1"
+				(rectangle
+					(start -3.81 2.54)
+					(end 3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "COIL1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "COIL2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "RGT13_2_1"
+				(circle
+					(center 0 1.524)
+					(radius 0.4)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.524)
+					(radius 0.4)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.9) (xy -2 1.7)
+					)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin no_connect line
+					(at -5.08 1.27 0)
+					(length 0)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -5.08 -1.27 0)
+					(length 0)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.9)
+					(name "CONT_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.9)
+					(name "CONT_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 12.7 12.7)
+		(end 203.2 203.2)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2c784b35-0de2-5cb9-ace0-0a6753462392")
+	)
+	(rectangle
+		(start 12.7 208.28)
+		(end 203.2 264.16)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fa888e5a-9938-5876-8091-d84587b7e50a")
+	)
+	(text "CH2 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 48.26 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "31d25037-90b3-5744-ad2a-07bfe5d6fdeb")
+	)
+	(text "CH8 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 154.94 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "3ea85d5d-3c04-51f6-9594-0134080981aa")
+	)
+	(text "DB25 PIN ORDER\nRelay n uses pins n and n+13: neighbours in the connector and in a ribbon cable.\n11, 24 = GND    12 = SCL    13 = SDA    25 = +5 V    shell = GND\n\nCONTACTS\nMax 100 V, 0.5 A and about 10 VA. For 0-5 V signals up to 1 MHz.\nWait 2 ms after switching. Do not switch battery + through a reed contact.\nFunctional isolation for low voltage only, not a safety barrier.\n\nRelay pins 1 and 7 do not exist on the RGT 13. The footprint has holes there so that\nmodern DIP reed relays can be fitted as spares."
+		(exclude_from_sim no)
+		(at 213.36 99.06 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "528f0f68-18ad-5979-9eb8-0a36312ba47f")
+	)
+	(text "CH1 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 30.48 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "5e2247d4-7c4f-55e9-bd25-12c5892e6622")
+	)
+	(text "CH4 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 83.82 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "6a7f0fb1-58c1-5b05-bf94-0303656c50b4")
+	)
+	(text "CH5 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 101.6 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "7dace431-9d13-5d24-83bb-aabce684fce6")
+	)
+	(text "CH10 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 190.5 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "9b5dbb67-d8b0-5057-b1a9-0cd32f3f93ac")
+	)
+	(text "CH6 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 119.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "9e8c2b12-efe5-50ac-84a1-489fcfa4b49f")
+	)
+	(text "CH3 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 66.04 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "c3a27dd4-c037-5332-a80d-8ea99ab00e15")
+	)
+	(text "CH9 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 172.72 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "db7f4d97-d5c8-53cb-80d2-7f73aba5d5d5")
+	)
+	(text "CH7 signal pair"
+		(exclude_from_sim no)
+		(at 17.78 137.16 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "e640235b-1e92-508e-8cd1-43cbc3d31ce0")
+	)
+	(text "CONTROL SIDE"
+		(exclude_from_sim no)
+		(at 15.24 210.82 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f79e6930-e38d-5512-b9ce-968ed3f1c994")
+	)
+	(text "ISOLATED SIDE: REED CONTACTS (floating, no connection to GND)"
+		(exclude_from_sim no)
+		(at 15.24 15.24 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "fe5210d0-5848-5a32-86b2-a515c5d5c3fb")
+	)
+	(junction
+		(at 154.94 242.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90c06c64-ac52-5a0f-9cf2-f755000faf3a")
+	)
+	(junction
+		(at 154.94 232.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e82ee816-1928-5cb4-9616-e3192c91f7e9")
+	)
+	(wire
+		(pts
+			(xy 60.96 99.06) (xy 167.64 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f9c8ae-26e5-5901-a95f-befee7a50dd6")
+	)
+	(wire
+		(pts
+			(xy 60.96 106.68) (xy 167.64 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b66208e-891c-5b52-87cb-0267ec73bc3f")
+	)
+	(wire
+		(pts
+			(xy 60.96 27.94) (xy 167.64 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d1021b0-2776-548f-85c2-d148e761b830")
+	)
+	(wire
+		(pts
+			(xy 149.86 234.95) (xy 167.64 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d7b9dfa-7592-5084-8861-76cae2a91d45")
+	)
+	(wire
+		(pts
+			(xy 154.94 229.87) (xy 154.94 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10fcbe38-1304-5f83-ac4b-fb1e23c6eb23")
+	)
+	(wire
+		(pts
+			(xy 149.86 240.03) (xy 167.64 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fd9cad6-f628-5e25-b83a-f1d3dc5b6eb8")
+	)
+	(wire
+		(pts
+			(xy 154.94 232.41) (xy 167.64 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "238ccf58-bcbb-50c8-a53e-7510014e12bc")
+	)
+	(wire
+		(pts
+			(xy 60.96 195.58) (xy 167.64 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eedafd7-a330-5e37-9875-a97459977afb")
+	)
+	(wire
+		(pts
+			(xy 154.94 232.41) (xy 154.94 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d92c55d-5aea-50e6-a323-4ca25524a389")
+	)
+	(wire
+		(pts
+			(xy 60.96 160.02) (xy 167.64 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f9907e2-aa8e-5344-8627-973553b6f063")
+	)
+	(wire
+		(pts
+			(xy 60.96 187.96) (xy 167.64 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "697d93c1-5eab-5683-9e43-d3865741c379")
+	)
+	(wire
+		(pts
+			(xy 60.96 63.5) (xy 167.64 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e466489-13e5-5a74-9f45-e8b601162b06")
+	)
+	(wire
+		(pts
+			(xy 154.94 229.87) (xy 167.64 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "721b4cc7-a075-56a2-88d8-a770cb940dad")
+	)
+	(wire
+		(pts
+			(xy 60.96 177.8) (xy 167.64 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72b06e0c-dfbb-5482-b3da-8c554d94e6b4")
+	)
+	(wire
+		(pts
+			(xy 154.94 242.57) (xy 154.94 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "747efd10-14b4-5ebc-9343-034371281aa1")
+	)
+	(wire
+		(pts
+			(xy 60.96 45.72) (xy 167.64 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fb111b9-4940-5109-b572-63eae653e5c3")
+	)
+	(wire
+		(pts
+			(xy 60.96 81.28) (xy 167.64 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89cd4b2d-1730-5e99-8430-d2e73a7f3df9")
+	)
+	(wire
+		(pts
+			(xy 60.96 88.9) (xy 167.64 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a86f466-53b7-55c1-9169-142bdedc201d")
+	)
+	(wire
+		(pts
+			(xy 60.96 152.4) (xy 167.64 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fffc78f-97dc-5416-b53c-3fc167a1991d")
+	)
+	(wire
+		(pts
+			(xy 60.96 142.24) (xy 167.64 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99fb25db-4d9d-5d08-ad21-65104a18d3f1")
+	)
+	(wire
+		(pts
+			(xy 60.96 116.84) (xy 167.64 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a50b81-06c6-571c-bc54-6f6d5ba43c3f")
+	)
+	(wire
+		(pts
+			(xy 60.96 170.18) (xy 167.64 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac5bac88-62da-51c1-b013-8df6dff321df")
+	)
+	(wire
+		(pts
+			(xy 127 237.49) (xy 167.64 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae76a578-70fd-5220-b433-750a73b0226a")
+	)
+	(wire
+		(pts
+			(xy 60.96 35.56) (xy 167.64 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b77620d9-7a04-532f-b5f7-e48fc48a3e01")
+	)
+	(wire
+		(pts
+			(xy 60.96 124.46) (xy 167.64 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb1ae73b-05f4-5385-8986-e8db4bc9a902")
+	)
+	(wire
+		(pts
+			(xy 60.96 53.34) (xy 167.64 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce0e4e54-95a0-5f91-8eaf-a0e6620e71eb")
+	)
+	(wire
+		(pts
+			(xy 154.94 242.57) (xy 167.64 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dafc71c2-dac3-547d-8b89-9bd80e844784")
+	)
+	(wire
+		(pts
+			(xy 127 227.33) (xy 127 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc300065-3753-5c2b-be78-9a7c45dfd297")
+	)
+	(wire
+		(pts
+			(xy 60.96 71.12) (xy 167.64 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc8f2b5b-b1de-566f-8b95-15b8a9d0ec84")
+	)
+	(wire
+		(pts
+			(xy 60.96 134.62) (xy 167.64 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcebf1ed-e9b1-5137-be94-151180a732ba")
+	)
+	(label "RC5_A"
+		(at 60.96 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06caf25b-63ce-528b-80e5-30a22effcb73")
+	)
+	(label "RC5_B"
+		(at 60.96 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06f26c2a-3f66-5641-bb75-d01fdadf5beb")
+	)
+	(label "RC3_B"
+		(at 60.96 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d441e06-25db-5772-ab56-bf9d150fb618")
+	)
+	(label "RC1_A"
+		(at 60.96 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d4dc8b7-5a3c-582b-bfba-2b45cba5a02f")
+	)
+	(label "RC9_B"
+		(at 60.96 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e923ff1-09bb-554f-8bc8-73cd585ed0dd")
+	)
+	(label "RC3_A"
+		(at 60.96 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23ac3ea7-3127-53dc-8887-333c837dd9f8")
+	)
+	(label "RC7_A"
+		(at 60.96 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c28ce4d-7992-51a1-80b2-0b4c396239a8")
+	)
+	(label "RC7_B"
+		(at 60.96 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4daa3cf2-4b4c-5d26-9a0c-44649954a94c")
+	)
+	(label "RC8_B"
+		(at 60.96 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51e341df-65b4-5555-a6f8-87a01aa3b57a")
+	)
+	(label "RC10_A"
+		(at 60.96 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c02cead-cd0e-56f1-8831-2ecd7254e6d3")
+	)
+	(label "RC2_A"
+		(at 60.96 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63bc442b-8868-5b86-b2d0-707195b52b96")
+	)
+	(label "RC10_B"
+		(at 60.96 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e70c7ec-a871-5bbe-9ee6-dc77407ac9c4")
+	)
+	(label "RC8_A"
+		(at 60.96 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "71088d6c-39dd-5c99-9027-c6b872eb5df8")
+	)
+	(label "RC1_B"
+		(at 60.96 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9de35e84-5550-5fd6-8d11-dc51b25c3389")
+	)
+	(label "RC9_A"
+		(at 60.96 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9df55c89-103e-5d5a-b9b0-a877bd0209c3")
+	)
+	(label "RC4_A"
+		(at 60.96 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a44f9cb4-06a8-5c72-b520-a779c7345e3a")
+	)
+	(label "RC4_B"
+		(at 60.96 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae5a29c8-6639-591e-b9e6-c444ebec5171")
+	)
+	(label "RC6_B"
+		(at 60.96 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3681ef9-7104-574d-8c46-66248628150e")
+	)
+	(label "RC6_A"
+		(at 60.96 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d76041bc-46bb-57a6-b83b-6842f5093ff2")
+	)
+	(label "RC2_B"
+		(at 60.96 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed04fb4a-7ed1-52b8-992c-77a790d3bda2")
+	)
+	(global_label "SCL"
+		(shape passive)
+		(at 149.86 234.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "38dc1c78-28d7-538a-9a8b-a9e0673b4fae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape passive)
+		(at 149.86 240.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f523503-1b50-5e07-93fb-d3dc2cdd0ace")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 67.31 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0233c67e-cc45-5b31-88ac-2d424582ce03")
+		(property "Reference" "K3"
+			(at 45.72 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "e62bfe07-ef9e-557c-afd9-2f8736957ce7")
+		)
+		(pin "8"
+			(uuid "66389dd8-174b-50de-9d1f-d10fb47e1ef4")
+		)
+		(pin "1"
+			(uuid "cff50bd8-bf62-54d3-a8d4-f0865e627b8f")
+		)
+		(pin "7"
+			(uuid "2602ff51-de36-5824-a5b4-70deb2508731")
+		)
+		(pin "6"
+			(uuid "a043efdd-265e-4eb2-b284-1bac475cc412")
+		)
+		(pin "2"
+			(uuid "d10bad44-9cff-4f0c-b78e-e6db80cf48c2")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K3")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 49.53 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03185074-5d84-54c7-a056-30b38eb9dc9f")
+		(property "Reference" "K2"
+			(at 45.72 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "8373960a-c316-5175-a221-059beab7a197")
+		)
+		(pin "8"
+			(uuid "ddca2e96-b7f5-5580-a2ba-b0d39b386ce0")
+		)
+		(pin "1"
+			(uuid "d955f1f2-4cfb-5f9f-98bb-e554c8171b3e")
+		)
+		(pin "7"
+			(uuid "54e33295-72fc-5431-bc96-ca7af0e10dc4")
+		)
+		(pin "2"
+			(uuid "23051554-cc31-4e21-9f43-ad5775d8a775")
+		)
+		(pin "6"
+			(uuid "1600f477-41eb-4fec-90d3-c554c744d9e8")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K2")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 31.75 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4034ecba-4154-510c-afab-0619684efcb6")
+		(property "Reference" "K1"
+			(at 45.72 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "5661708c-6362-5825-aa32-032125a6f359")
+		)
+		(pin "8"
+			(uuid "d6f0ddde-5197-50aa-9481-6051a976a4ce")
+		)
+		(pin "1"
+			(uuid "edca8a7e-fa62-5e33-b85f-c7e78f1766bc")
+		)
+		(pin "7"
+			(uuid "edbaae5b-908b-5b33-b354-732053119172")
+		)
+		(pin "6"
+			(uuid "83c889b7-dbe4-4fcb-9843-9004637a0781")
+		)
+		(pin "2"
+			(uuid "560183e2-98cd-4f3e-a8de-5c0f4f6c9c42")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 85.09 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "512f4da1-2f60-5910-bd48-961a6708cf5c")
+		(property "Reference" "K4"
+			(at 45.72 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "1f8bf18a-b7c6-5564-987e-896589647b21")
+		)
+		(pin "8"
+			(uuid "8142fea8-09b4-552d-aeed-ef1e7390b148")
+		)
+		(pin "1"
+			(uuid "b8aa05f2-d7aa-5473-b519-8c52fbf81d8e")
+		)
+		(pin "7"
+			(uuid "c0c7adf6-8332-5a4f-9428-858b83802c37")
+		)
+		(pin "6"
+			(uuid "dc2ea270-87fb-452f-b56a-5e2679fa7e31")
+		)
+		(pin "2"
+			(uuid "c243b2d9-8bf9-4421-904a-47a59075c427")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K4")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 120.65 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "893521c1-3bdd-5a75-9a86-fb4203f86dfb")
+		(property "Reference" "K6"
+			(at 45.72 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "cf193790-1606-5911-ada7-255d6b0ba3b2")
+		)
+		(pin "8"
+			(uuid "0d8564be-87c4-5ab9-a56e-003e988430a4")
+		)
+		(pin "1"
+			(uuid "37079b74-7459-5cc3-919f-7a9c04e65701")
+		)
+		(pin "7"
+			(uuid "ec9108f7-df3b-5bde-b941-4abb086de176")
+		)
+		(pin "6"
+			(uuid "1105d725-70f0-42f5-b91d-d5573fb9a3b0")
+		)
+		(pin "2"
+			(uuid "ea95d2da-5d57-4dcc-918c-3b2af55f1c7f")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K6")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 127 227.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8fa7d3b9-8aac-5acf-b839-e1494c228444")
+		(property "Reference" "#PWR4037"
+			(at 129.54 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 127 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fe084e4-a230-51a6-a8c4-bf6d754c5b05")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "#PWR4037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 248.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afa499fc-8e63-53b8-b6e5-194547f1acdb")
+		(property "Reference" "#PWR4034"
+			(at 157.48 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2e322b7-010b-51ed-a588-e220e0f79a1d")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "#PWR4034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:DB25F")
+		(at 177.8 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c470947d-b686-5144-a0e2-919d15e6b574")
+		(property "Reference" "J1"
+			(at 172.72 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "A-DF 25 A/KG-T1"
+			(at 170.18 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:DSUB-25F_ASSMANN_A-DF25A-KG-T1"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "A-DF 25 A/KG-T1"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ASSMANN WSW"
+			(at 177.8 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52d8cf38-082a-5c59-abc9-1e54d702260c")
+		)
+		(pin "14"
+			(uuid "449c319e-5cf1-58bb-b1d0-3dee482b7f62")
+		)
+		(pin "2"
+			(uuid "b7442e22-e6ae-56f4-a790-4f550863bc0f")
+		)
+		(pin "15"
+			(uuid "501749e7-c477-5c1d-b14c-595c968e0ab4")
+		)
+		(pin "3"
+			(uuid "a0d4dfcd-d7a5-5620-b5fa-5014b04891d1")
+		)
+		(pin "16"
+			(uuid "558274c8-61dc-55d7-b949-1744f7ec4189")
+		)
+		(pin "4"
+			(uuid "7667ee07-834c-5bf9-ad8a-1b9763ff68b4")
+		)
+		(pin "17"
+			(uuid "9a7f6f32-abee-54aa-9919-58896e384c73")
+		)
+		(pin "5"
+			(uuid "07288639-b692-5278-8d3c-562def704e43")
+		)
+		(pin "18"
+			(uuid "cdce9b73-8439-5cc5-bda1-b24b9f9aee5e")
+		)
+		(pin "6"
+			(uuid "af340fe9-cac0-5f4c-8bd4-bb139b0dcd2b")
+		)
+		(pin "19"
+			(uuid "74adc571-ea57-52d1-a05b-7cedb37a89d7")
+		)
+		(pin "7"
+			(uuid "1a650564-072d-5a1a-9cca-4d2eee600743")
+		)
+		(pin "20"
+			(uuid "2b9d811f-0f30-51bc-a127-13528be18009")
+		)
+		(pin "8"
+			(uuid "43aded5f-e730-54ca-ae7f-b59a77ea9784")
+		)
+		(pin "21"
+			(uuid "d00ee0d6-aa00-5cee-8def-dcd199656416")
+		)
+		(pin "9"
+			(uuid "b6742e75-34bd-579c-8163-5bb5ff4c9d39")
+		)
+		(pin "22"
+			(uuid "a1a1704f-65d5-58ed-a874-c55681b01c29")
+		)
+		(pin "10"
+			(uuid "a1a736de-1213-567c-ae17-a236b6d65de6")
+		)
+		(pin "23"
+			(uuid "a7fb592b-cce4-5965-b1dc-9640f6a58247")
+		)
+		(pin "13"
+			(uuid "1794e215-a095-4808-8cc9-c653c6bf7455")
+		)
+		(pin "SH"
+			(uuid "6d673ee2-8d42-4c7d-a463-92ccef138e91")
+		)
+		(pin "11"
+			(uuid "174481f3-ca0a-4b00-8810-7f8cbcbedef8")
+		)
+		(pin "12"
+			(uuid "f846ca4d-0868-4226-9db0-a2c76ddbd94a")
+		)
+		(pin "25"
+			(uuid "2feb84b6-5be6-46d0-a021-2e569153e049")
+		)
+		(pin "24"
+			(uuid "ccaf66ba-025b-428c-90a4-e704ce90c430")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 156.21 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c836040f-9930-542f-ad5c-2d287d30d90f")
+		(property "Reference" "K8"
+			(at 45.72 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "9e3de940-f0a0-5cbc-8cd5-037302b0fb17")
+		)
+		(pin "8"
+			(uuid "7c0abe7c-3ea2-53ab-ad66-adb7d5b0e8b5")
+		)
+		(pin "1"
+			(uuid "6570834e-d9ab-5ca9-897e-b64891c9ac4b")
+		)
+		(pin "7"
+			(uuid "b1ce7ac5-be35-5cb3-8860-55061088b81b")
+		)
+		(pin "2"
+			(uuid "61ef86c9-0ed8-4e1e-af22-4334f04734a7")
+		)
+		(pin "6"
+			(uuid "e3d2179a-8288-4de6-b4b3-9a7ce6413a10")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K8")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:DB25F")
+		(at 177.8 236.22 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df9a3a87-612e-58ca-a14d-f0c8382d6ccc")
+		(property "Reference" "J1"
+			(at 172.72 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "A-DF 25 A/KG-T1"
+			(at 170.18 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:DSUB-25F_ASSMANN_A-DF25A-KG-T1"
+			(at 177.8 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "A-DF 25 A/KG-T1"
+			(at 177.8 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ASSMANN WSW"
+			(at 177.8 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "11"
+			(uuid "84b6bfed-95a9-54d8-a52d-207571fe77bd")
+		)
+		(pin "24"
+			(uuid "a3e58dc6-05e1-5e68-a58c-46b236250fa4")
+		)
+		(pin "12"
+			(uuid "6b7da47f-44a2-5a57-a89e-ea9777ab5807")
+		)
+		(pin "25"
+			(uuid "7e7ecfd6-1ea9-50c4-8713-e5fbb43b454b")
+		)
+		(pin "13"
+			(uuid "f1f3139a-1d0c-547d-9f8f-54d673e7678c")
+		)
+		(pin "SH"
+			(uuid "0549316b-4ce3-53ab-90f1-b59f8746fcca")
+		)
+		(pin "23"
+			(uuid "b88780ed-8f86-4f4a-a085-cf5f3fd1ae80")
+		)
+		(pin "21"
+			(uuid "65971ba8-beaf-40d2-b0cd-47cab76a3a19")
+		)
+		(pin "10"
+			(uuid "10f758e3-7a6b-4701-a027-7c6bf43c163d")
+		)
+		(pin "8"
+			(uuid "b265aed2-d6be-4081-b3b3-9a4cf9e4e674")
+		)
+		(pin "9"
+			(uuid "00cb2328-ae38-4309-8459-71d4490b2066")
+		)
+		(pin "3"
+			(uuid "b28a3119-1089-4252-b5a5-3a09a15715bf")
+		)
+		(pin "22"
+			(uuid "551f954b-dfd3-4887-bdf3-d9bd98ef1bb6")
+		)
+		(pin "1"
+			(uuid "4c40da37-9c8d-493f-8a62-93fccf7e6425")
+		)
+		(pin "15"
+			(uuid "cc907b81-e122-45be-9b0b-475df30f68c2")
+		)
+		(pin "20"
+			(uuid "a952707c-db16-4b80-925d-08da8143252e")
+		)
+		(pin "4"
+			(uuid "347e8b67-c685-4826-ba68-af66556d4def")
+		)
+		(pin "19"
+			(uuid "bdb0f3dc-251f-4cd0-9705-f38a3de37afa")
+		)
+		(pin "2"
+			(uuid "fb77b011-3259-4e43-87e4-547aafa4dac8")
+		)
+		(pin "5"
+			(uuid "00b260e8-56de-4dfc-a81b-675ddb12d262")
+		)
+		(pin "17"
+			(uuid "c17909bc-3072-4851-b041-70db71785d4d")
+		)
+		(pin "7"
+			(uuid "0c5ea7ba-74bf-4a67-8999-15bb83916b20")
+		)
+		(pin "14"
+			(uuid "c5b155fb-3dbe-4eba-907f-66023a58020b")
+		)
+		(pin "6"
+			(uuid "77523737-9c46-4276-8488-669fcb48cd5a")
+		)
+		(pin "16"
+			(uuid "85e1cf4a-018b-4321-ab9d-23f36a9dc7e5")
+		)
+		(pin "18"
+			(uuid "9267bcfc-134e-48bb-b479-2a2ddc75931c")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "J1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 173.99 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e74b9a7b-88f6-5f6b-a373-8a9420c64b70")
+		(property "Reference" "K9"
+			(at 45.72 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "c43adde0-c593-5b85-b29d-a532506cc74a")
+		)
+		(pin "8"
+			(uuid "20708b97-4aa8-55af-9316-1929bfdea6e5")
+		)
+		(pin "1"
+			(uuid "986a39a7-87bf-5813-86dc-36fb64f17077")
+		)
+		(pin "7"
+			(uuid "3122a32a-9722-5eac-81bc-2753bae0a754")
+		)
+		(pin "6"
+			(uuid "057e82b6-165c-4ff4-a539-76ca93acc0f4")
+		)
+		(pin "2"
+			(uuid "c1b4548b-3533-40ee-a47f-2f2e8e261b85")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K9")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 102.87 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e891f2f9-cbed-54fd-b9b4-2b3e20a6a262")
+		(property "Reference" "K5"
+			(at 45.72 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "b9382c9b-401a-599d-9c3d-1143707adf91")
+		)
+		(pin "8"
+			(uuid "ae26ee7b-0f00-5ee4-9ee1-980f193021b9")
+		)
+		(pin "1"
+			(uuid "0bedbbd0-4570-5f1e-98ae-8fdf2275a500")
+		)
+		(pin "7"
+			(uuid "7a338da8-21c5-59fa-91c8-e63d224e8199")
+		)
+		(pin "2"
+			(uuid "49863fdd-7ef9-4227-829c-a83028de6090")
+		)
+		(pin "6"
+			(uuid "80c2d5bd-acda-4f23-8797-5452caa469c1")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K5")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 191.77 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb4a033c-345b-5848-adf2-c6bf0cbdb37a")
+		(property "Reference" "K10"
+			(at 45.72 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "6e72a22d-f912-5255-8394-4d1bf4683b89")
+		)
+		(pin "8"
+			(uuid "26dc77a5-9b6a-52ff-b8b5-b5842e584365")
+		)
+		(pin "1"
+			(uuid "744923a8-5e56-5424-8b17-d3c2a290c369")
+		)
+		(pin "7"
+			(uuid "8f0cb0ec-cdd7-5940-92bb-f07d5f249fc4")
+		)
+		(pin "2"
+			(uuid "d2c9d76a-19bf-43aa-8c1c-b1eb588e2e95")
+		)
+		(pin "6"
+			(uuid "17a3f990-63fa-4b2c-9cf4-d24657271d6d")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K10")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "relayctl:RGT13")
+		(at 60.96 138.43 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed9d61d1-cd41-5e7f-8500-11efe326e8f9")
+		(property "Reference" "K7"
+			(at 45.72 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RGT 13/1-03/505/01"
+			(at 64.77 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "relayctl:Relay_RGT13_DIL14"
+			(at 60.96 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "4289ebff-0615-50fd-8f00-56f8cd57fb40")
+		)
+		(pin "8"
+			(uuid "c8dd2c4b-6808-515f-a467-5c4f2060c09d")
+		)
+		(pin "1"
+			(uuid "3f018ab5-7ea7-5649-9138-57ece3b34d67")
+		)
+		(pin "7"
+			(uuid "36033ff2-d2f2-5345-8fee-058c7055ddb3")
+		)
+		(pin "2"
+			(uuid "6baf3967-6fd0-4e14-92d2-0693abd1d7f5")
+		)
+		(pin "6"
+			(uuid "35b86095-79bb-4d00-b72d-94b93592303b")
+		)
+		(instances
+			(project "relay-controller"
+				(path "/7aef604e-8205-5f4d-8579-027b3b3ba951/9d7a7f4b-9885-556f-ae34-12707f851cfd"
+					(reference "K7")
+					(unit 2)
+				)
+			)
+		)
+	)
+)

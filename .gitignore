@@ -1,0 +1,21 @@
+# KiCad: locks, backups, caches, per-user view state
+*.lck
+*-backups/
+_autosave-*
+*.bak
+*.kicad_prl
+fp-info-cache
+\#auto_saved_files#
+# KiCad 10 local history (its own git repo)
+.history/
+
+# Claude's scratch/check outputs (scan crops, renders, temp project copies)
+.claude-check/
+
+# OS / editor
+.DS_Store
+*~
+
+# netcheck temp exports
+.netcheck/
+__pycache__/

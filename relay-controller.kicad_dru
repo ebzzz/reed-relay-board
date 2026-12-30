@@ -1,0 +1,5 @@
+(version 1)
+# Reed contacts stay clear of all control-side copper
+(rule "contacts to control side"
+  (constraint clearance (min 0.5mm))
+  (condition "A.NetClass == 'CONTACT' && B.NetClass != 'CONTACT'"))

@@ -21,4 +21,5 @@
   (fp_line (start 8.720 -2.750) (end 8.720 17.990) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
   (fp_line (start 8.720 17.990) (end -1.100 17.990) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
   (fp_line (start -1.100 17.990) (end -1.100 -2.750) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))
+  (model "${KIPRJMOD}/relayctl.3dshapes/Relay_RGT13_DIL14.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

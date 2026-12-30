@@ -1,0 +1,17 @@
+Checks for the files the docs were generated from (2026-12-30T19:23:35+01:00)
+Git: ee396b5 + uncommitted changes
+
+ERC:
+      1   [lib_symbol_issues]: Symbol 'MCP23017_SO' not found in symbol library 'Interface_Expansion'
+     12   [lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in library 'Transistor_FET'
+      1   [lib_symbol_mismatch]: Symbol 'Jumper_3_Open' doesn't match copy in library 'Jumper'
+     24   [lib_symbol_mismatch]: Symbol 'LED' doesn't match copy in library 'Device'
+      1   [unconnected_wire_endpoint]: Unconnected wire endpoint
+
+DRC (zones refilled, schematic parity):
+  Found 22 DRC violations
+  Found 0 unconnected pads
+  Found 0 Footprint errors
+      2   error (excluded)  clearance
+      3   warning (excluded)  silk_over_copper
+     17   warning (excluded)  silk_overlap

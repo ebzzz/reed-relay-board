@@ -10,7 +10,7 @@
 		(rev "A1")
 		(company "eximo.se")
 		(comment 1 "16-channel I²C reed relay and MOSFET controller")
-		(comment 2 "Boards 1-7 identical; jumper shunts differ")
+		(comment 2 "Boards 0-7 identical; jumper shunts differ")
 	)
 	(lib_symbols
 		(symbol "Device:D"
@@ -4813,6 +4813,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 355.6 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 353.06 68.58 0)
 			(hide yes)
@@ -5049,6 +5060,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 40.64 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 38.1 149.86 0)
 			(hide yes)
@@ -5200,6 +5222,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 236.22 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 238.76 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5517,6 +5550,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C81598"
+			(at 387.35 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 383.54 124.46 0)
 			(hide yes)
@@ -5673,6 +5717,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22962"
+			(at 45.72 140.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 48.26 142.24 0)
 			(hide yes)
@@ -5744,6 +5799,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 139.7 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5927,6 +5993,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C81598"
+			(at 90.17 207.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 86.36 205.74 0)
 			(hide yes)
@@ -6101,6 +6178,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 157.48 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 154.94 68.58 0)
 			(hide yes)
@@ -6181,6 +6269,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 40.64 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 38.1 68.58 0)
 			(hide yes)
@@ -6252,6 +6351,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 147.32 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 144.78 58.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6497,6 +6607,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C81598"
+			(at 288.29 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 284.48 124.46 0)
 			(hide yes)
@@ -6568,6 +6689,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 139.7 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6901,6 +7033,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C81598"
+			(at 90.17 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 86.36 43.18 0)
 			(hide yes)
@@ -6972,6 +7115,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 154.94 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 157.48 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7208,6 +7362,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 48.26 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 45.72 221.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7959,6 +8124,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C81598"
+			(at 90.17 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 86.36 124.46 0)
 			(hide yes)
@@ -8182,6 +8358,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 236.22 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 238.76 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8423,6 +8610,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 355.6 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 353.06 149.86 0)
 			(hide yes)
@@ -8579,6 +8777,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22962"
+			(at 144.78 140.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 147.32 142.24 0)
 			(hide yes)
@@ -8726,6 +8935,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 335.28 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 337.82 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8958,6 +9178,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 345.44 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 342.9 58.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9311,6 +9542,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C81598"
+			(at 387.35 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 383.54 43.18 0)
 			(hide yes)
@@ -9471,6 +9713,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C81598"
+			(at 189.23 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 185.42 124.46 0)
 			(hide yes)
@@ -9542,6 +9795,17 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 185.42 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 189.23 207.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9702,6 +9966,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 254 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 256.54 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10691,6 +10966,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22962"
+			(at 45.72 58.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 48.26 60.96 0)
 			(hide yes)
@@ -10762,6 +11048,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 345.44 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 342.9 140.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11016,6 +11313,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 55.88 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 58.42 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11741,6 +12049,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 58.42 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 55.88 68.58 0)
 			(hide yes)
@@ -12227,6 +12546,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 58.42 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 55.88 231.14 0)
 			(hide yes)
@@ -12383,6 +12713,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22962"
+			(at 243.84 140.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 246.38 142.24 0)
 			(hide yes)
@@ -12454,6 +12795,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 139.7 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12619,6 +12971,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 337.82 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 335.28 68.58 0)
 			(hide yes)
@@ -12690,6 +13053,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 246.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 243.84 58.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12846,6 +13220,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 254 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 256.54 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13181,6 +13566,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 40.64 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 38.1 231.14 0)
 			(hide yes)
@@ -13431,6 +13827,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 157.48 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 154.94 149.86 0)
 			(hide yes)
@@ -13582,6 +13989,17 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 185.42 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 189.23 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13830,6 +14248,17 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 284.48 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 288.29 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14424,6 +14853,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 147.32 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 144.78 221.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

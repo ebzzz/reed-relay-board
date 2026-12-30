@@ -19,3 +19,6 @@ fp-info-cache
 # netcheck temp exports
 .netcheck/
 __pycache__/
+
+# production packages (tools/make_production.sh)
+production/

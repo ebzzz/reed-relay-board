@@ -10,7 +10,7 @@
 		(rev "A1")
 		(company "eximo.se")
 		(comment 1 "16-channel I²C reed relay and MOSFET controller")
-		(comment 2 "Boards 1-7 identical; jumper shunts differ")
+		(comment 2 "Boards 0-7 identical; jumper shunts differ")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x02"
@@ -2746,7 +2746,7 @@
 		)
 		(uuid "6afabd11-b7ff-51b5-91e4-f67b02f40b61")
 	)
-	(text "Start-up order: OLATA/B = 0x00, then IODIRA/B = 0x00. Leave GPPUA/B = 0x00:\ninternal pull-ups can partly turn the MOSFETs on.\nGPA7 and GPB7 are used as outputs only."
+	(text "Start-up order: OLATA = 0x00, OLATB = 0x3C (J18 relays off), then IODIRA/B = 0x00. Leave GPPUA/B = 0x00:\ninternal pull-ups can partly turn the MOSFETs on.\nGPA7 and GPB7 are used as outputs only."
 		(exclude_from_sim no)
 		(at 203.2 175.26 0)
 		(effects
@@ -2757,7 +2757,7 @@
 		)
 		(uuid "94a1e4d2-7ae0-5fda-b5f4-2fa20925983d")
 	)
-	(text "Board 1 = 0x20: all open.   Board 2 = 0x21: JP1 closed.   Board 3 = 0x22: JP2 closed."
+	(text "Board 0 = 0x20: all open.   Board 1 = 0x21: JP1 closed.   Board 2 = 0x22: JP2 closed."
 		(exclude_from_sim no)
 		(at 15.24 200.66 0)
 		(effects
@@ -2852,7 +2852,7 @@
 		(uuid "a42edbc5-f88c-5ca0-aae1-210da3d13cf2")
 	)
 	(junction
-		(at 297.18 50.8)
+		(at 297.18 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a44114c7-617a-5270-b01b-889bffd16cf4")
@@ -2897,7 +2897,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 48.26) (xy 297.18 50.8)
+			(xy 297.18 53.34) (xy 297.18 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3087,7 +3087,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 50.8) (xy 276.86 54.61)
+			(xy 289.56 55.88) (xy 289.56 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3567,7 +3567,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 62.23) (xy 276.86 66.04)
+			(xy 289.56 66.04) (xy 289.56 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3717,7 +3717,7 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 50.8) (xy 297.18 71.12)
+			(xy 297.18 55.88) (xy 297.18 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3757,7 +3757,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 50.8) (xy 297.18 50.8)
+			(xy 289.56 55.88) (xy 297.18 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4496,6 +4496,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C59782"
+			(at 135.89 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 132.08 45.72 0)
 			(hide yes)
@@ -4567,6 +4578,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 101.6 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 104.14 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4656,6 +4678,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2836440"
+			(at 128.27 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 124.46 254 0)
 			(hide yes)
@@ -4727,6 +4760,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 45.72 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 48.26 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5041,6 +5085,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 66.04 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 68.58 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5590,6 +5645,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 124.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 121.92 104.14 0)
 			(hide yes)
@@ -5670,6 +5736,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 160.02 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 157.48 180.34 0)
 			(hide yes)
@@ -5741,6 +5818,17 @@
 		)
 		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
 			(at 101.6 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C269134"
+			(at 95.25 243.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6020,7 +6108,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 297.18 48.26 0)
+		(at 297.18 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6030,7 +6118,7 @@
 		(dnp no)
 		(uuid "75cad769-9612-58a2-8098-7571983b73dd")
 		(property "Reference" "#PWR1071"
-			(at 299.72 46.99 0)
+			(at 299.72 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6041,7 +6129,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 297.18 44.45 0)
+			(at 297.18 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6051,7 +6139,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 297.18 48.26 0)
+			(at 297.18 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,7 +6150,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 48.26 0)
+			(at 297.18 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6073,7 +6161,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 297.18 48.26 0)
+			(at 297.18 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6281,6 +6369,17 @@
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 45.72 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2887276"
+			(at 49.53 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6554,7 +6653,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 276.86 66.04 0)
+		(at 289.56 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6564,7 +6663,7 @@
 		(dnp no)
 		(uuid "93fd53d9-a5b1-51a8-aff2-c847ac4004f0")
 		(property "Reference" "#PWR1072"
-			(at 279.4 64.77 0)
+			(at 292.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6575,7 +6674,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 276.86 71.12 0)
+			(at 289.56 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6585,7 +6684,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 276.86 66.04 0)
+			(at 289.56 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6596,7 +6695,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.86 66.04 0)
+			(at 289.56 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6607,7 +6706,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 276.86 66.04 0)
+			(at 289.56 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7060,6 +7159,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C47023"
+			(at 302.26 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 297.18 99.06 0)
 			(hide yes)
@@ -7370,6 +7480,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C59782"
+			(at 74.93 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 71.12 45.72 0)
 			(hide yes)
@@ -7526,6 +7647,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 27.94 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 25.4 104.14 0)
 			(hide yes)
@@ -7664,7 +7796,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 276.86 58.42 0)
+		(at 289.56 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7674,7 +7806,7 @@
 		(dnp no)
 		(uuid "d3615f71-5078-53ce-b67a-1b46cd9a551c")
 		(property "Reference" "C4"
-			(at 264.16 57.15 0)
+			(at 276.86 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7685,7 +7817,7 @@
 			)
 		)
 		(property "Value" "100nF X7R"
-			(at 259.08 59.69 0)
+			(at 271.78 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7696,7 +7828,18 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 276.86 58.42 0)
+			(at 289.56 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 271.78 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7707,7 +7850,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 276.86 58.42 0)
+			(at 289.56 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7718,7 +7861,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 276.86 58.42 0)
+			(at 289.56 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

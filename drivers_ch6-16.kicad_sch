@@ -10,7 +10,7 @@
 		(rev "A1")
 		(company "eximo.se")
 		(comment 1 "16-channel I²C reed relay and MOSFET controller")
-		(comment 2 "Boards 1-7 identical; jumper shunts differ")
+		(comment 2 "Boards 0-7 identical; jumper shunts differ")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x03"
@@ -1603,7 +1603,7 @@
 		)
 		(uuid "3d75fbd0-a49e-5c96-ad40-fc5530a25f58")
 	)
-	(text "External relay board \"four channel relay\"\n1. GND\n2. IN1 / CH11\n3. IN2 / CH12\n4. IN3 / CH13\n5. IN4 / CH14\n6. +5V\nGPIO high = IN low = relay on. Wire loads to COM and NO."
+	(text "External relay board \"four channel relay\"\n1. GND\n2. IN1 / CH11\n3. IN2 / CH12\n4. IN3 / CH13\n5. IN4 / CH14\n6. +5V\nGeneric active-low 4-channel relay module for Raspberry Pi\n(3.3 V inputs OK).\nGPIO low = IN low = relay on.\nGPIO high or input = relay off.\nWrite OLATB = 0x3C before IODIRB so CH11-CH14 start off.\nWire loads to COM and NO."
 		(exclude_from_sim no)
 		(at 101.6 34.29 0)
 		(effects
@@ -2656,6 +2656,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22962"
+			(at 45.72 134.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 48.26 137.16 0)
 			(hide yes)
@@ -2966,6 +2977,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 40.64 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 38.1 144.78 0)
 			(hide yes)
@@ -3037,6 +3059,17 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 76.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 80.01 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3197,6 +3230,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 154.94 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 157.48 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3836,6 +3880,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 58.42 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 55.88 144.78 0)
 			(hide yes)
@@ -4068,6 +4123,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22962"
+			(at 144.78 134.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Datasheet" ""
 			(at 147.32 137.16 0)
 			(hide yes)
@@ -4139,6 +4205,17 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 139.7 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4299,6 +4376,17 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 175.26 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 179.07 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
